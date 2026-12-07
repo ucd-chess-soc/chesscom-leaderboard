@@ -1,0 +1,5255 @@
+{
+ "generated_at": "2026-12-07T20:27:51+00:00",
+ "club": "ucd-chess-society",
+ "time_classes": [
+  "rapid",
+  "blitz",
+  "bullet"
+ ],
+ "periods": {
+  "week": {
+   "label": "Week",
+   "headline": "This week's movers",
+   "since": "2026-11-30T20:27:51+00:00",
+   "rolling": true
+  },
+  "month": {
+   "label": "30 days",
+   "headline": "Movers, last 30 days",
+   "since": "2026-11-07T20:27:51+00:00",
+   "rolling": true
+  },
+  "term": {
+   "label": "Term",
+   "headline": "Movers this term",
+   "since": "2026-09-07T00:00:00+00:00",
+   "rolling": false
+  }
+ },
+ "boards": {
+  "rapid": [
+   {
+    "username": "ajv09200",
+    "name": "ajv09200",
+    "rating": 1066,
+    "periods": {
+     "week": {
+      "delta": -16,
+      "games": 17,
+      "new": false
+     },
+     "month": {
+      "delta": 54,
+      "games": 72,
+      "new": false
+     },
+     "term": {
+      "delta": 47,
+      "games": 223,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "alan2187",
+    "name": "alan2187",
+    "rating": 619,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -27,
+      "games": 12,
+      "new": false
+     },
+     "term": {
+      "delta": 226,
+      "games": 36,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "alexkiersey",
+    "name": "alexkiersey",
+    "rating": 1335,
+    "periods": {
+     "week": {
+      "delta": -8,
+      "games": 18,
+      "new": false
+     },
+     "month": {
+      "delta": 120,
+      "games": 243,
+      "new": false
+     },
+     "term": {
+      "delta": 379,
+      "games": 682,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bala",
+    "name": "bala",
+    "rating": 1531,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 6,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "balaadity",
+    "name": "balaadity",
+    "rating": 1531,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bc3141",
+    "name": "bc3141",
+    "rating": 1965,
+    "periods": {
+     "week": {
+      "delta": -11,
+      "games": 16,
+      "new": false
+     },
+     "month": {
+      "delta": 74,
+      "games": 67,
+      "new": false
+     },
+     "term": {
+      "delta": 327,
+      "games": 247,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "beetrootp00",
+    "name": "beetrootp00",
+    "rating": 1099,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bingu_1",
+    "name": "bingu_1",
+    "rating": 369,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 21,
+      "games": 38,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "catrinwodrich",
+    "name": "catrinwodrich",
+    "rating": 331,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "changxin96",
+    "name": "changxin96",
+    "rating": 258,
+    "periods": {
+     "week": {
+      "delta": -8,
+      "games": 27,
+      "new": false
+     },
+     "month": {
+      "delta": -2,
+      "games": 122,
+      "new": false
+     },
+     "term": {
+      "delta": 55,
+      "games": 185,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "checkmatesam14",
+    "name": "checkmatesam14",
+    "rating": 829,
+    "periods": {
+     "week": {
+      "delta": 125,
+      "games": 14,
+      "new": false
+     },
+     "month": {
+      "delta": 140,
+      "games": 16,
+      "new": false
+     },
+     "term": {
+      "delta": 140,
+      "games": 16,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "chesstickles07",
+    "name": "chesstickles07",
+    "rating": 737,
+    "periods": {
+     "week": {
+      "delta": 10,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 9,
+      "new": false
+     },
+     "term": {
+      "delta": -27,
+      "games": 42,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "codymcg",
+    "name": "codymcg",
+    "rating": 918,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 14,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "delta": 26,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "dad109",
+    "name": "dad109",
+    "rating": 1844,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 45,
+      "games": 7,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "deviprasad11",
+    "name": "deviprasad11",
+    "rating": 1066,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "emlowen",
+    "name": "emlowen",
+    "rating": 1101,
+    "periods": {
+     "week": {
+      "delta": -1,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "delta": -34,
+      "games": 12,
+      "new": false
+     },
+     "term": {
+      "delta": -48,
+      "games": 62,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "ericwangisbadatchess",
+    "name": "ericwangisbadatchess",
+    "rating": 1611,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 8,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "delta": 223,
+      "games": 147,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "gnik_hs",
+    "name": "gnik_hs",
+    "rating": 567,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "hamrhd06",
+    "name": "hamrhd06",
+    "rating": 2001,
+    "periods": {
+     "week": {
+      "delta": 53,
+      "games": 24,
+      "new": false
+     },
+     "month": {
+      "delta": 62,
+      "games": 36,
+      "new": false
+     },
+     "term": {
+      "delta": 181,
+      "games": 126,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "hansimen_isusingatplug",
+    "name": "hansimen_isusingatplug",
+    "rating": 805,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -18,
+      "games": 3,
+      "new": false
+     },
+     "term": {
+      "delta": -18,
+      "games": 3,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "jinglebagel",
+    "name": "jinglebagel",
+    "rating": 2101,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "jujujvz",
+    "name": "jujujvz",
+    "rating": 1877,
+    "periods": {
+     "week": {
+      "delta": -19,
+      "games": 80,
+      "new": false
+     },
+     "month": {
+      "delta": 175,
+      "games": 269,
+      "new": false
+     },
+     "term": {
+      "delta": 219,
+      "games": 784,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "leo_coyle",
+    "name": "leo_coyle",
+    "rating": 1054,
+    "periods": {
+     "week": {
+      "delta": -8,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "delta": -32,
+      "games": 25,
+      "new": false
+     },
+     "term": {
+      "delta": 95,
+      "games": 50,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "leraiog",
+    "name": "leraiog",
+    "rating": 1317,
+    "periods": {
+     "week": {
+      "delta": -24,
+      "games": 78,
+      "new": false
+     },
+     "month": {
+      "delta": 260,
+      "games": 184,
+      "new": false
+     },
+     "term": {
+      "delta": 239,
+      "games": 214,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "lucachinno32",
+    "name": "lucachinno32",
+    "rating": 1599,
+    "periods": {
+     "week": {
+      "delta": 48,
+      "games": 55,
+      "new": false
+     },
+     "month": {
+      "delta": 40,
+      "games": 362,
+      "new": false
+     },
+     "term": {
+      "delta": 123,
+      "games": 840,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "marchess64",
+    "name": "marchess64",
+    "rating": 2157,
+    "periods": {
+     "week": {
+      "delta": 11,
+      "games": 5,
+      "new": false
+     },
+     "month": {
+      "delta": -2,
+      "games": 30,
+      "new": false
+     },
+     "term": {
+      "delta": 9,
+      "games": 46,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "medievaltwo",
+    "name": "medievaltwo",
+    "rating": 1431,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "michaelon_chess",
+    "name": "michaelon_chess",
+    "rating": 1041,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "delta": -45,
+      "games": 16,
+      "new": false
+     },
+     "term": {
+      "delta": -16,
+      "games": 20,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "milena373",
+    "name": "milena373",
+    "rating": 1842,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "mylesmcmanusrk",
+    "name": "mylesmcmanusrk",
+    "rating": 1677,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -29,
+      "games": 25,
+      "new": false
+     },
+     "term": {
+      "delta": 27,
+      "games": 46,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "niallfitzgerald1",
+    "name": "niallfitzgerald1",
+    "rating": 1511,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "nuqmanzul",
+    "name": "nuqmanzul",
+    "rating": 1976,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "quasimodos-self-hate",
+    "name": "quasimodos-self-hate",
+    "rating": 754,
+    "periods": {
+     "week": {
+      "delta": -8,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "delta": -25,
+      "games": 3,
+      "new": false
+     },
+     "term": {
+      "delta": -56,
+      "games": 55,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "rc2903",
+    "name": "rc2903",
+    "rating": 1499,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 53,
+      "games": 22,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "shcannyy",
+    "name": "shcannyy",
+    "rating": 2081,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 97,
+      "games": 14,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "shimmy-steel",
+    "name": "shimmy-steel",
+    "rating": 1407,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 6,
+      "games": 7,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "therealreggie10",
+    "name": "therealreggie10",
+    "rating": 120,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": -37,
+      "games": 7,
+      "new": false
+     }
+    }
+   }
+  ],
+  "blitz": [
+   {
+    "username": "ajv09200",
+    "name": "ajv09200",
+    "rating": 878,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 20,
+      "games": 3,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "alan2187",
+    "name": "alan2187",
+    "rating": 454,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 57,
+      "games": 5,
+      "new": false
+     },
+     "term": {
+      "delta": 87,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "alexkiersey",
+    "name": "alexkiersey",
+    "rating": 1195,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 34,
+      "games": 11,
+      "new": false
+     },
+     "term": {
+      "delta": 156,
+      "games": 31,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bala",
+    "name": "bala",
+    "rating": 1223,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 44,
+      "games": 86,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bc3141",
+    "name": "bc3141",
+    "rating": 1540,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": -195,
+      "games": 41,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "beetrootp00",
+    "name": "beetrootp00",
+    "rating": 1081,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 17,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bingu_1",
+    "name": "bingu_1",
+    "rating": 326,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": -204,
+      "games": 3,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "checkmatesam14",
+    "name": "checkmatesam14",
+    "rating": 782,
+    "periods": {
+     "week": {
+      "delta": 13,
+      "games": 14,
+      "new": false
+     },
+     "month": {
+      "delta": 53,
+      "games": 74,
+      "new": false
+     },
+     "term": {
+      "delta": 239,
+      "games": 106,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "chesstickles07",
+    "name": "chesstickles07",
+    "rating": 343,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 55,
+      "games": 4,
+      "new": false
+     },
+     "term": {
+      "delta": 54,
+      "games": 26,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "codymcg",
+    "name": "codymcg",
+    "rating": 489,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "delta": 18,
+      "games": 6,
+      "new": false
+     },
+     "term": {
+      "delta": 57,
+      "games": 28,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "dad109",
+    "name": "dad109",
+    "rating": 1760,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 45,
+      "games": 32,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "deviprasad11",
+    "name": "deviprasad11",
+    "rating": 1355,
+    "periods": {
+     "week": {
+      "delta": 46,
+      "games": 98,
+      "new": false
+     },
+     "month": {
+      "delta": 20,
+      "games": 116,
+      "new": false
+     },
+     "term": {
+      "delta": 164,
+      "games": 208,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "emlowen",
+    "name": "emlowen",
+    "rating": 807,
+    "periods": {
+     "week": {
+      "delta": 23,
+      "games": 5,
+      "new": false
+     },
+     "month": {
+      "delta": 32,
+      "games": 8,
+      "new": false
+     },
+     "term": {
+      "delta": 71,
+      "games": 108,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "ericwangisbadatchess",
+    "name": "ericwangisbadatchess",
+    "rating": 1703,
+    "periods": {
+     "week": {
+      "delta": -16,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "delta": 17,
+      "games": 25,
+      "new": false
+     },
+     "term": {
+      "delta": 220,
+      "games": 369,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "gnik_hs",
+    "name": "gnik_hs",
+    "rating": 1047,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 57,
+      "games": 33,
+      "new": false
+     },
+     "term": {
+      "delta": 264,
+      "games": 107,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "hamrhd06",
+    "name": "hamrhd06",
+    "rating": 1802,
+    "periods": {
+     "week": {
+      "delta": 70,
+      "games": 82,
+      "new": false
+     },
+     "month": {
+      "delta": 71,
+      "games": 256,
+      "new": false
+     },
+     "term": {
+      "delta": -37,
+      "games": 778,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "hansimen_isusingatplug",
+    "name": "hansimen_isusingatplug",
+    "rating": 603,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 39,
+      "games": 33,
+      "new": false
+     },
+     "term": {
+      "delta": 80,
+      "games": 62,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "jinglebagel",
+    "name": "jinglebagel",
+    "rating": 2049,
+    "periods": {
+     "week": {
+      "delta": 15,
+      "games": 4,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 28,
+      "new": false
+     },
+     "term": {
+      "delta": 14,
+      "games": 69,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "jujujvz",
+    "name": "jujujvz",
+    "rating": 1235,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -2,
+      "games": 16,
+      "new": false
+     },
+     "term": {
+      "delta": -9,
+      "games": 29,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "leo_coyle",
+    "name": "leo_coyle",
+    "rating": 779,
+    "periods": {
+     "week": {
+      "delta": -24,
+      "games": 4,
+      "new": false
+     },
+     "month": {
+      "delta": -24,
+      "games": 4,
+      "new": false
+     },
+     "term": {
+      "delta": -119,
+      "games": 22,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "leraiog",
+    "name": "leraiog",
+    "rating": 641,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -1,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": -82,
+      "games": 12,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "lucachinno32",
+    "name": "lucachinno32",
+    "rating": 1097,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": 315,
+      "games": 90,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "marchess64",
+    "name": "marchess64",
+    "rating": 2016,
+    "periods": {
+     "week": {
+      "delta": 11,
+      "games": 3,
+      "new": false
+     },
+     "month": {
+      "delta": 93,
+      "games": 43,
+      "new": false
+     },
+     "term": {
+      "delta": 28,
+      "games": 125,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "medievaltwo",
+    "name": "medievaltwo",
+    "rating": 1096,
+    "periods": {
+     "week": {
+      "delta": 15,
+      "games": 6,
+      "new": false
+     },
+     "month": {
+      "delta": -64,
+      "games": 109,
+      "new": false
+     },
+     "term": {
+      "delta": 6,
+      "games": 146,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "michaelon_chess",
+    "name": "michaelon_chess",
+    "rating": 1424,
+    "periods": {
+     "week": {
+      "delta": 156,
+      "games": 68,
+      "new": false
+     },
+     "month": {
+      "delta": 15,
+      "games": 320,
+      "new": false
+     },
+     "term": {
+      "delta": 151,
+      "games": 1049,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "milena373",
+    "name": "milena373",
+    "rating": 1900,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 21,
+      "new": false
+     },
+     "term": {
+      "delta": 88,
+      "games": 124,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "mylesmcmanusrk",
+    "name": "mylesmcmanusrk",
+    "rating": 1403,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 261,
+      "games": 6,
+      "new": false
+     },
+     "term": {
+      "delta": -125,
+      "games": 9,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "niallfitzgerald1",
+    "name": "niallfitzgerald1",
+    "rating": 1786,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 291,
+      "games": 149,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "nuqmanzul",
+    "name": "nuqmanzul",
+    "rating": 1838,
+    "periods": {
+     "week": {
+      "delta": -17,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "delta": -17,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": -18,
+      "games": 4,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "quasimodos-self-hate",
+    "name": "quasimodos-self-hate",
+    "rating": 400,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": -196,
+      "games": 7,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "rc2903",
+    "name": "rc2903",
+    "rating": 1007,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": -99,
+      "games": 9,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "shcannyy",
+    "name": "shcannyy",
+    "rating": 1520,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": -31,
+      "games": 2,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "shimmy-steel",
+    "name": "shimmy-steel",
+    "rating": 1229,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "therealreggie10",
+    "name": "therealreggie10",
+    "rating": 100,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  ],
+  "bullet": [
+   {
+    "username": "ajv09200",
+    "name": "ajv09200",
+    "rating": 980,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "alan2187",
+    "name": "alan2187",
+    "rating": 259,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -46,
+      "games": 3,
+      "new": false
+     },
+     "term": {
+      "delta": -46,
+      "games": 3,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "alexkiersey",
+    "name": "alexkiersey",
+    "rating": 777,
+    "periods": {
+     "week": {
+      "delta": -8,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "delta": -16,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": -21,
+      "games": 105,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bala",
+    "name": "bala",
+    "rating": 1170,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "balaadity",
+    "name": "balaadity",
+    "rating": 1140,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "beetrootp00",
+    "name": "beetrootp00",
+    "rating": 1117,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "catrinwodrich",
+    "name": "catrinwodrich",
+    "rating": 212,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 1,
+      "new": true
+     },
+     "term": {
+      "delta": 0,
+      "games": 1,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "checkmatesam14",
+    "name": "checkmatesam14",
+    "rating": 1004,
+    "periods": {
+     "week": {
+      "delta": 181,
+      "games": 98,
+      "new": false
+     },
+     "month": {
+      "delta": 292,
+      "games": 144,
+      "new": false
+     },
+     "term": {
+      "delta": 341,
+      "games": 289,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "chesstickles07",
+    "name": "chesstickles07",
+    "rating": 458,
+    "periods": {
+     "week": {
+      "delta": -40,
+      "games": 9,
+      "new": false
+     },
+     "month": {
+      "delta": -8,
+      "games": 98,
+      "new": false
+     },
+     "term": {
+      "delta": 1,
+      "games": 290,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "codymcg",
+    "name": "codymcg",
+    "rating": 266,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 66,
+      "games": 25,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "dad109",
+    "name": "dad109",
+    "rating": 1702,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 60,
+      "games": 21,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "deviprasad11",
+    "name": "deviprasad11",
+    "rating": 1448,
+    "periods": {
+     "week": {
+      "delta": 15,
+      "games": 28,
+      "new": false
+     },
+     "month": {
+      "delta": 206,
+      "games": 475,
+      "new": false
+     },
+     "term": {
+      "delta": 231,
+      "games": 1568,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "emlowen",
+    "name": "emlowen",
+    "rating": 393,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "ericwangisbadatchess",
+    "name": "ericwangisbadatchess",
+    "rating": 1630,
+    "periods": {
+     "week": {
+      "delta": -60,
+      "games": 104,
+      "new": false
+     },
+     "month": {
+      "delta": -55,
+      "games": 594,
+      "new": false
+     },
+     "term": {
+      "delta": 146,
+      "games": 1214,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "hamrhd06",
+    "name": "hamrhd06",
+    "rating": 1601,
+    "periods": {
+     "week": {
+      "delta": -68,
+      "games": 65,
+      "new": false
+     },
+     "month": {
+      "delta": -29,
+      "games": 127,
+      "new": false
+     },
+     "term": {
+      "delta": -3,
+      "games": 578,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "hansimen_isusingatplug",
+    "name": "hansimen_isusingatplug",
+    "rating": 449,
+    "periods": {
+     "week": {
+      "delta": 8,
+      "games": 3,
+      "new": false
+     },
+     "month": {
+      "delta": 33,
+      "games": 39,
+      "new": false
+     },
+     "term": {
+      "delta": 64,
+      "games": 58,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "jinglebagel",
+    "name": "jinglebagel",
+    "rating": 2053,
+    "periods": {
+     "week": {
+      "delta": 15,
+      "games": 21,
+      "new": false
+     },
+     "month": {
+      "delta": 7,
+      "games": 26,
+      "new": false
+     },
+     "term": {
+      "delta": 73,
+      "games": 349,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "jujujvz",
+    "name": "jujujvz",
+    "rating": 1110,
+    "periods": {
+     "week": {
+      "delta": 51,
+      "games": 11,
+      "new": false
+     },
+     "month": {
+      "delta": 88,
+      "games": 24,
+      "new": false
+     },
+     "term": {
+      "delta": 116,
+      "games": 31,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "leo_coyle",
+    "name": "leo_coyle",
+    "rating": 834,
+    "periods": {
+     "week": {
+      "delta": 133,
+      "games": 10,
+      "new": false
+     },
+     "month": {
+      "delta": 133,
+      "games": 10,
+      "new": false
+     },
+     "term": {
+      "delta": 158,
+      "games": 13,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "leraiog",
+    "name": "leraiog",
+    "rating": 830,
+    "periods": {
+     "week": {
+      "delta": 30,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "delta": 30,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "delta": 68,
+      "games": 4,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "lucachinno32",
+    "name": "lucachinno32",
+    "rating": 827,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 28,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": 25,
+      "games": 21,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "marchess64",
+    "name": "marchess64",
+    "rating": 2004,
+    "periods": {
+     "week": {
+      "delta": 9,
+      "games": 129,
+      "new": false
+     },
+     "month": {
+      "delta": 29,
+      "games": 574,
+      "new": false
+     },
+     "term": {
+      "delta": -35,
+      "games": 770,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "medievaltwo",
+    "name": "medievaltwo",
+    "rating": 718,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -68,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": -34,
+      "games": 3,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "michaelon_chess",
+    "name": "michaelon_chess",
+    "rating": 1520,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 17,
+      "games": 7,
+      "new": false
+     },
+     "term": {
+      "delta": 146,
+      "games": 40,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "milena373",
+    "name": "milena373",
+    "rating": 1709,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -94,
+      "games": 52,
+      "new": false
+     },
+     "term": {
+      "delta": -85,
+      "games": 326,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "mylesmcmanusrk",
+    "name": "mylesmcmanusrk",
+    "rating": 1501,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -13,
+      "games": 9,
+      "new": false
+     },
+     "term": {
+      "delta": -472,
+      "games": 25,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "nuqmanzul",
+    "name": "nuqmanzul",
+    "rating": 1571,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "quasimodos-self-hate",
+    "name": "quasimodos-self-hate",
+    "rating": 486,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": -82,
+      "games": 1,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "rc2903",
+    "name": "rc2903",
+    "rating": 1160,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": 6,
+      "games": 30,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "shcannyy",
+    "name": "shcannyy",
+    "rating": 1132,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -11,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "delta": -63,
+      "games": 8,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "shimmy-steel",
+    "name": "shimmy-steel",
+    "rating": 705,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "therealreggie10",
+    "name": "therealreggie10",
+    "rating": 100,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  ],
+  "combined": [
+   {
+    "username": "ajv09200",
+    "name": "ajv09200",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -16.0,
+      "games": 17,
+      "new": false
+     },
+     "month": {
+      "delta": 54.0,
+      "games": 72,
+      "new": false
+     },
+     "term": {
+      "delta": 46.6,
+      "games": 226,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "alan2187",
+    "name": "alan2187",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -8.8,
+      "games": 20,
+      "new": false
+     },
+     "term": {
+      "delta": 189.3,
+      "games": 45,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "alexkiersey",
+    "name": "alexkiersey",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -8.0,
+      "games": 19,
+      "new": false
+     },
+     "month": {
+      "delta": 115.2,
+      "games": 256,
+      "new": false
+     },
+     "term": {
+      "delta": 319.2,
+      "games": 818,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bala",
+    "name": "bala",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0.0,
+      "games": 6,
+      "new": false
+     },
+     "term": {
+      "delta": 41.1,
+      "games": 92,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "balaadity",
+    "name": "balaadity",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bc3141",
+    "name": "bc3141",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -11.0,
+      "games": 16,
+      "new": false
+     },
+     "month": {
+      "delta": 74.0,
+      "games": 67,
+      "new": false
+     },
+     "term": {
+      "delta": 252.7,
+      "games": 288,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "beetrootp00",
+    "name": "beetrootp00",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 17.0,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "bingu_1",
+    "name": "bingu_1",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 4.5,
+      "games": 41,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "catrinwodrich",
+    "name": "catrinwodrich",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0.0,
+      "games": 1,
+      "new": true
+     },
+     "term": {
+      "delta": 0.0,
+      "games": 1,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "changxin96",
+    "name": "changxin96",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -8.0,
+      "games": 27,
+      "new": false
+     },
+     "month": {
+      "delta": -2.0,
+      "games": 122,
+      "new": false
+     },
+     "term": {
+      "delta": 55.0,
+      "games": 185,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "checkmatesam14",
+    "name": "checkmatesam14",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 156.1,
+      "games": 126,
+      "new": false
+     },
+     "month": {
+      "delta": 206.0,
+      "games": 234,
+      "new": false
+     },
+     "term": {
+      "delta": 306.9,
+      "games": 411,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "chesstickles07",
+    "name": "chesstickles07",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -35.0,
+      "games": 10,
+      "new": false
+     },
+     "month": {
+      "delta": -5.1,
+      "games": 111,
+      "new": false
+     },
+     "term": {
+      "delta": 1.6,
+      "games": 358,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "codymcg",
+    "name": "codymcg",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0.0,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "delta": 17.4,
+      "games": 7,
+      "new": false
+     },
+     "term": {
+      "delta": 57.7,
+      "games": 59,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "dad109",
+    "name": "dad109",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 50.2,
+      "games": 60,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "deviprasad11",
+    "name": "deviprasad11",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 39.1,
+      "games": 126,
+      "new": false
+     },
+     "month": {
+      "delta": 169.5,
+      "games": 591,
+      "new": false
+     },
+     "term": {
+      "delta": 223.2,
+      "games": 1776,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "emlowen",
+    "name": "emlowen",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 16.1,
+      "games": 7,
+      "new": false
+     },
+     "month": {
+      "delta": -7.6,
+      "games": 20,
+      "new": false
+     },
+     "term": {
+      "delta": 27.6,
+      "games": 170,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "ericwangisbadatchess",
+    "name": "ericwangisbadatchess",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -59.2,
+      "games": 106,
+      "new": false
+     },
+     "month": {
+      "delta": -52.0,
+      "games": 620,
+      "new": false
+     },
+     "term": {
+      "delta": 168.3,
+      "games": 1730,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "gnik_hs",
+    "name": "gnik_hs",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 57.0,
+      "games": 33,
+      "new": false
+     },
+     "term": {
+      "delta": 264.0,
+      "games": 107,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "hamrhd06",
+    "name": "hamrhd06",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 15.2,
+      "games": 171,
+      "new": false
+     },
+     "month": {
+      "delta": 39.9,
+      "games": 419,
+      "new": false
+     },
+     "term": {
+      "delta": -5.2,
+      "games": 1482,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "hansimen_isusingatplug",
+    "name": "hansimen_isusingatplug",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 8.0,
+      "games": 3,
+      "new": false
+     },
+     "month": {
+      "delta": 33.6,
+      "games": 75,
+      "new": false
+     },
+     "term": {
+      "delta": 70.1,
+      "games": 123,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "jinglebagel",
+    "name": "jinglebagel",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 15.0,
+      "games": 25,
+      "new": false
+     },
+     "month": {
+      "delta": 3.4,
+      "games": 54,
+      "new": false
+     },
+     "term": {
+      "delta": 63.3,
+      "games": 418,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "jujujvz",
+    "name": "jujujvz",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -10.5,
+      "games": 91,
+      "new": false
+     },
+     "month": {
+      "delta": 159.1,
+      "games": 309,
+      "new": false
+     },
+     "term": {
+      "delta": 207.4,
+      "games": 844,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "leo_coyle",
+    "name": "leo_coyle",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 81.7,
+      "games": 15,
+      "new": false
+     },
+     "month": {
+      "delta": 11.1,
+      "games": 39,
+      "new": false
+     },
+     "term": {
+      "delta": 49.2,
+      "games": 85,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "leraiog",
+    "name": "leraiog",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -23.3,
+      "games": 79,
+      "new": false
+     },
+     "month": {
+      "delta": 256.0,
+      "games": 187,
+      "new": false
+     },
+     "term": {
+      "delta": 219.3,
+      "games": 230,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "lucachinno32",
+    "name": "lucachinno32",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 48.0,
+      "games": 55,
+      "new": false
+     },
+     "month": {
+      "delta": 39.7,
+      "games": 366,
+      "new": false
+     },
+     "term": {
+      "delta": 139.0,
+      "games": 951,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "marchess64",
+    "name": "marchess64",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 9.1,
+      "games": 137,
+      "new": false
+     },
+     "month": {
+      "delta": 31.8,
+      "games": 647,
+      "new": false
+     },
+     "term": {
+      "delta": -24.5,
+      "games": 941,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "medievaltwo",
+    "name": "medievaltwo",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 15.0,
+      "games": 6,
+      "new": false
+     },
+     "month": {
+      "delta": -64.1,
+      "games": 111,
+      "new": false
+     },
+     "term": {
+      "delta": 5.2,
+      "games": 149,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "michaelon_chess",
+    "name": "michaelon_chess",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 151.5,
+      "games": 70,
+      "new": false
+     },
+     "month": {
+      "delta": 12.2,
+      "games": 343,
+      "new": false
+     },
+     "term": {
+      "delta": 147.8,
+      "games": 1109,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "milena373",
+    "name": "milena373",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -67.0,
+      "games": 73,
+      "new": false
+     },
+     "term": {
+      "delta": -37.3,
+      "games": 450,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "mylesmcmanusrk",
+    "name": "mylesmcmanusrk",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 18.1,
+      "games": 40,
+      "new": false
+     },
+     "term": {
+      "delta": -146.0,
+      "games": 80,
+      "new": true
+     }
+    }
+   },
+   {
+    "username": "niallfitzgerald1",
+    "name": "niallfitzgerald1",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 291.0,
+      "games": 149,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "nuqmanzul",
+    "name": "nuqmanzul",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -17.0,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "delta": -17.0,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": -18.0,
+      "games": 4,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "quasimodos-self-hate",
+    "name": "quasimodos-self-hate",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": -8.0,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "delta": -25.0,
+      "games": 3,
+      "new": false
+     },
+     "term": {
+      "delta": -72.0,
+      "games": 63,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "rc2903",
+    "name": "rc2903",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0.0,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "delta": 7.5,
+      "games": 61,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "shcannyy",
+    "name": "shcannyy",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": -11.0,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "delta": 33.0,
+      "games": 24,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "shimmy-steel",
+    "name": "shimmy-steel",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": 6.0,
+      "games": 7,
+      "new": false
+     }
+    }
+   },
+   {
+    "username": "therealreggie10",
+    "name": "therealreggie10",
+    "rating": null,
+    "periods": {
+     "week": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "delta": 0,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "delta": -37.0,
+      "games": 7,
+      "new": false
+     }
+    }
+   }
+  ]
+ },
+ "players": {
+  "ajv09200": {
+   "rapid": {
+    "current": 1066,
+    "periods": {
+     "week": {
+      "start": 1082,
+      "games": 17,
+      "new": false
+     },
+     "month": {
+      "start": 1012,
+      "games": 72,
+      "new": false
+     },
+     "term": {
+      "start": 1019,
+      "games": 223,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 878,
+    "periods": {
+     "week": {
+      "start": 878,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 878,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 858,
+      "games": 3,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 980,
+    "periods": {
+     "week": {
+      "start": 980,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 980,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 980,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  },
+  "alan2187": {
+   "rapid": {
+    "current": 619,
+    "periods": {
+     "week": {
+      "start": 619,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 646,
+      "games": 12,
+      "new": false
+     },
+     "term": {
+      "start": 393,
+      "games": 36,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 454,
+    "periods": {
+     "week": {
+      "start": 454,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 397,
+      "games": 5,
+      "new": false
+     },
+     "term": {
+      "start": 367,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 259,
+    "periods": {
+     "week": {
+      "start": 259,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 305,
+      "games": 3,
+      "new": false
+     },
+     "term": {
+      "start": 305,
+      "games": 3,
+      "new": false
+     }
+    }
+   }
+  },
+  "alexkiersey": {
+   "rapid": {
+    "current": 1335,
+    "periods": {
+     "week": {
+      "start": 1343,
+      "games": 18,
+      "new": false
+     },
+     "month": {
+      "start": 1215,
+      "games": 243,
+      "new": false
+     },
+     "term": {
+      "start": 956,
+      "games": 682,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1195,
+    "periods": {
+     "week": {
+      "start": 1195,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1161,
+      "games": 11,
+      "new": false
+     },
+     "term": {
+      "start": 1039,
+      "games": 31,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 777,
+    "periods": {
+     "week": {
+      "start": 785,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "start": 793,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "start": 798,
+      "games": 105,
+      "new": false
+     }
+    }
+   }
+  },
+  "bala": {
+   "rapid": {
+    "current": 1531,
+    "periods": {
+     "week": {
+      "start": 1531,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1531,
+      "games": 6,
+      "new": false
+     },
+     "term": {
+      "start": 1531,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1223,
+    "periods": {
+     "week": {
+      "start": 1223,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1223,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1179,
+      "games": 86,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1170,
+    "periods": {
+     "week": {
+      "start": 1170,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1170,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1170,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  },
+  "balaadity": {
+   "rapid": {
+    "current": 1531,
+    "periods": {
+     "week": {
+      "start": 1531,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1531,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1531,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1140,
+    "periods": {
+     "week": {
+      "start": 1140,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1140,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1140,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  },
+  "bc3141": {
+   "rapid": {
+    "current": 1965,
+    "periods": {
+     "week": {
+      "start": 1976,
+      "games": 16,
+      "new": false
+     },
+     "month": {
+      "start": 1891,
+      "games": 67,
+      "new": false
+     },
+     "term": {
+      "start": 1638,
+      "games": 247,
+      "new": true
+     }
+    }
+   },
+   "blitz": {
+    "current": 1540,
+    "periods": {
+     "week": {
+      "start": 1540,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1540,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1735,
+      "games": 41,
+      "new": true
+     }
+    }
+   }
+  },
+  "beetrootp00": {
+   "rapid": {
+    "current": 1099,
+    "periods": {
+     "week": {
+      "start": 1099,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1099,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1099,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1081,
+    "periods": {
+     "week": {
+      "start": 1081,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1081,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1064,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1117,
+    "periods": {
+     "week": {
+      "start": 1117,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1117,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1117,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  },
+  "bingu_1": {
+   "rapid": {
+    "current": 369,
+    "periods": {
+     "week": {
+      "start": 369,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 369,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 348,
+      "games": 38,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 326,
+    "periods": {
+     "week": {
+      "start": 326,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 326,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 530,
+      "games": 3,
+      "new": true
+     }
+    }
+   }
+  },
+  "catrinwodrich": {
+   "rapid": {
+    "current": 331,
+    "periods": {
+     "week": {
+      "start": 331,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 331,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 331,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 212,
+    "periods": {
+     "week": {
+      "start": 212,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 212,
+      "games": 1,
+      "new": true
+     },
+     "term": {
+      "start": 212,
+      "games": 1,
+      "new": true
+     }
+    }
+   }
+  },
+  "changxin96": {
+   "rapid": {
+    "current": 258,
+    "periods": {
+     "week": {
+      "start": 266,
+      "games": 27,
+      "new": false
+     },
+     "month": {
+      "start": 260,
+      "games": 122,
+      "new": false
+     },
+     "term": {
+      "start": 203,
+      "games": 185,
+      "new": true
+     }
+    }
+   }
+  },
+  "checkmatesam14": {
+   "rapid": {
+    "current": 829,
+    "periods": {
+     "week": {
+      "start": 704,
+      "games": 14,
+      "new": false
+     },
+     "month": {
+      "start": 689,
+      "games": 16,
+      "new": false
+     },
+     "term": {
+      "start": 689,
+      "games": 16,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 782,
+    "periods": {
+     "week": {
+      "start": 769,
+      "games": 14,
+      "new": false
+     },
+     "month": {
+      "start": 729,
+      "games": 74,
+      "new": false
+     },
+     "term": {
+      "start": 543,
+      "games": 106,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1004,
+    "periods": {
+     "week": {
+      "start": 823,
+      "games": 98,
+      "new": false
+     },
+     "month": {
+      "start": 712,
+      "games": 144,
+      "new": false
+     },
+     "term": {
+      "start": 663,
+      "games": 289,
+      "new": false
+     }
+    }
+   }
+  },
+  "chesstickles07": {
+   "rapid": {
+    "current": 737,
+    "periods": {
+     "week": {
+      "start": 727,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "start": 737,
+      "games": 9,
+      "new": false
+     },
+     "term": {
+      "start": 764,
+      "games": 42,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 343,
+    "periods": {
+     "week": {
+      "start": 343,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 288,
+      "games": 4,
+      "new": false
+     },
+     "term": {
+      "start": 289,
+      "games": 26,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 458,
+    "periods": {
+     "week": {
+      "start": 498,
+      "games": 9,
+      "new": false
+     },
+     "month": {
+      "start": 466,
+      "games": 98,
+      "new": false
+     },
+     "term": {
+      "start": 457,
+      "games": 290,
+      "new": false
+     }
+    }
+   }
+  },
+  "codymcg": {
+   "rapid": {
+    "current": 918,
+    "periods": {
+     "week": {
+      "start": 918,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 904,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "start": 892,
+      "games": 6,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 489,
+    "periods": {
+     "week": {
+      "start": 489,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "start": 471,
+      "games": 6,
+      "new": false
+     },
+     "term": {
+      "start": 432,
+      "games": 28,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 266,
+    "periods": {
+     "week": {
+      "start": 266,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 266,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 200,
+      "games": 25,
+      "new": false
+     }
+    }
+   }
+  },
+  "dad109": {
+   "rapid": {
+    "current": 1844,
+    "periods": {
+     "week": {
+      "start": 1844,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1844,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1799,
+      "games": 7,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1760,
+    "periods": {
+     "week": {
+      "start": 1760,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1760,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1715,
+      "games": 32,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1702,
+    "periods": {
+     "week": {
+      "start": 1702,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1702,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1642,
+      "games": 21,
+      "new": false
+     }
+    }
+   }
+  },
+  "deviprasad11": {
+   "rapid": {
+    "current": 1066,
+    "periods": {
+     "week": {
+      "start": 1066,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1066,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1066,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1355,
+    "periods": {
+     "week": {
+      "start": 1309,
+      "games": 98,
+      "new": false
+     },
+     "month": {
+      "start": 1335,
+      "games": 116,
+      "new": false
+     },
+     "term": {
+      "start": 1191,
+      "games": 208,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1448,
+    "periods": {
+     "week": {
+      "start": 1433,
+      "games": 28,
+      "new": false
+     },
+     "month": {
+      "start": 1242,
+      "games": 475,
+      "new": false
+     },
+     "term": {
+      "start": 1217,
+      "games": 1568,
+      "new": false
+     }
+    }
+   }
+  },
+  "emlowen": {
+   "rapid": {
+    "current": 1101,
+    "periods": {
+     "week": {
+      "start": 1102,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "start": 1135,
+      "games": 12,
+      "new": false
+     },
+     "term": {
+      "start": 1149,
+      "games": 62,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 807,
+    "periods": {
+     "week": {
+      "start": 784,
+      "games": 5,
+      "new": false
+     },
+     "month": {
+      "start": 775,
+      "games": 8,
+      "new": false
+     },
+     "term": {
+      "start": 736,
+      "games": 108,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 393,
+    "periods": {
+     "week": {
+      "start": 393,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 393,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 393,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  },
+  "ericwangisbadatchess": {
+   "rapid": {
+    "current": 1611,
+    "periods": {
+     "week": {
+      "start": 1611,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1603,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "start": 1388,
+      "games": 147,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1703,
+    "periods": {
+     "week": {
+      "start": 1719,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "start": 1686,
+      "games": 25,
+      "new": false
+     },
+     "term": {
+      "start": 1483,
+      "games": 369,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1630,
+    "periods": {
+     "week": {
+      "start": 1690,
+      "games": 104,
+      "new": false
+     },
+     "month": {
+      "start": 1685,
+      "games": 594,
+      "new": false
+     },
+     "term": {
+      "start": 1484,
+      "games": 1214,
+      "new": false
+     }
+    }
+   }
+  },
+  "gnik_hs": {
+   "rapid": {
+    "current": 567,
+    "periods": {
+     "week": {
+      "start": 567,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 567,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 567,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1047,
+    "periods": {
+     "week": {
+      "start": 1047,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 990,
+      "games": 33,
+      "new": false
+     },
+     "term": {
+      "start": 783,
+      "games": 107,
+      "new": false
+     }
+    }
+   }
+  },
+  "hamrhd06": {
+   "rapid": {
+    "current": 2001,
+    "periods": {
+     "week": {
+      "start": 1948,
+      "games": 24,
+      "new": false
+     },
+     "month": {
+      "start": 1939,
+      "games": 36,
+      "new": false
+     },
+     "term": {
+      "start": 1820,
+      "games": 126,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1802,
+    "periods": {
+     "week": {
+      "start": 1732,
+      "games": 82,
+      "new": false
+     },
+     "month": {
+      "start": 1731,
+      "games": 256,
+      "new": false
+     },
+     "term": {
+      "start": 1839,
+      "games": 778,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1601,
+    "periods": {
+     "week": {
+      "start": 1669,
+      "games": 65,
+      "new": false
+     },
+     "month": {
+      "start": 1630,
+      "games": 127,
+      "new": false
+     },
+     "term": {
+      "start": 1604,
+      "games": 578,
+      "new": false
+     }
+    }
+   }
+  },
+  "hansimen_isusingatplug": {
+   "rapid": {
+    "current": 805,
+    "periods": {
+     "week": {
+      "start": 805,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 823,
+      "games": 3,
+      "new": false
+     },
+     "term": {
+      "start": 823,
+      "games": 3,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 603,
+    "periods": {
+     "week": {
+      "start": 603,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 564,
+      "games": 33,
+      "new": false
+     },
+     "term": {
+      "start": 523,
+      "games": 62,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 449,
+    "periods": {
+     "week": {
+      "start": 441,
+      "games": 3,
+      "new": false
+     },
+     "month": {
+      "start": 416,
+      "games": 39,
+      "new": false
+     },
+     "term": {
+      "start": 385,
+      "games": 58,
+      "new": false
+     }
+    }
+   }
+  },
+  "jinglebagel": {
+   "rapid": {
+    "current": 2101,
+    "periods": {
+     "week": {
+      "start": 2101,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 2101,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 2101,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 2049,
+    "periods": {
+     "week": {
+      "start": 2034,
+      "games": 4,
+      "new": false
+     },
+     "month": {
+      "start": 2049,
+      "games": 28,
+      "new": false
+     },
+     "term": {
+      "start": 2035,
+      "games": 69,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 2053,
+    "periods": {
+     "week": {
+      "start": 2038,
+      "games": 21,
+      "new": false
+     },
+     "month": {
+      "start": 2046,
+      "games": 26,
+      "new": false
+     },
+     "term": {
+      "start": 1980,
+      "games": 349,
+      "new": false
+     }
+    }
+   }
+  },
+  "jujujvz": {
+   "rapid": {
+    "current": 1877,
+    "periods": {
+     "week": {
+      "start": 1896,
+      "games": 80,
+      "new": false
+     },
+     "month": {
+      "start": 1702,
+      "games": 269,
+      "new": false
+     },
+     "term": {
+      "start": 1658,
+      "games": 784,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1235,
+    "periods": {
+     "week": {
+      "start": 1235,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1237,
+      "games": 16,
+      "new": false
+     },
+     "term": {
+      "start": 1244,
+      "games": 29,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1110,
+    "periods": {
+     "week": {
+      "start": 1059,
+      "games": 11,
+      "new": false
+     },
+     "month": {
+      "start": 1022,
+      "games": 24,
+      "new": false
+     },
+     "term": {
+      "start": 994,
+      "games": 31,
+      "new": false
+     }
+    }
+   }
+  },
+  "leo_coyle": {
+   "rapid": {
+    "current": 1054,
+    "periods": {
+     "week": {
+      "start": 1062,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "start": 1086,
+      "games": 25,
+      "new": false
+     },
+     "term": {
+      "start": 959,
+      "games": 50,
+      "new": true
+     }
+    }
+   },
+   "blitz": {
+    "current": 779,
+    "periods": {
+     "week": {
+      "start": 803,
+      "games": 4,
+      "new": false
+     },
+     "month": {
+      "start": 803,
+      "games": 4,
+      "new": false
+     },
+     "term": {
+      "start": 898,
+      "games": 22,
+      "new": true
+     }
+    }
+   },
+   "bullet": {
+    "current": 834,
+    "periods": {
+     "week": {
+      "start": 701,
+      "games": 10,
+      "new": false
+     },
+     "month": {
+      "start": 701,
+      "games": 10,
+      "new": false
+     },
+     "term": {
+      "start": 676,
+      "games": 13,
+      "new": true
+     }
+    }
+   }
+  },
+  "leraiog": {
+   "rapid": {
+    "current": 1317,
+    "periods": {
+     "week": {
+      "start": 1341,
+      "games": 78,
+      "new": false
+     },
+     "month": {
+      "start": 1057,
+      "games": 184,
+      "new": false
+     },
+     "term": {
+      "start": 1078,
+      "games": 214,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 641,
+    "periods": {
+     "week": {
+      "start": 641,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 642,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "start": 723,
+      "games": 12,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 830,
+    "periods": {
+     "week": {
+      "start": 800,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "start": 800,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "start": 762,
+      "games": 4,
+      "new": false
+     }
+    }
+   }
+  },
+  "lucachinno32": {
+   "rapid": {
+    "current": 1599,
+    "periods": {
+     "week": {
+      "start": 1551,
+      "games": 55,
+      "new": false
+     },
+     "month": {
+      "start": 1559,
+      "games": 362,
+      "new": false
+     },
+     "term": {
+      "start": 1476,
+      "games": 840,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1097,
+    "periods": {
+     "week": {
+      "start": 1097,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1097,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "start": 782,
+      "games": 90,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 827,
+    "periods": {
+     "week": {
+      "start": 827,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 799,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "start": 802,
+      "games": 21,
+      "new": false
+     }
+    }
+   }
+  },
+  "marchess64": {
+   "rapid": {
+    "current": 2157,
+    "periods": {
+     "week": {
+      "start": 2146,
+      "games": 5,
+      "new": false
+     },
+     "month": {
+      "start": 2159,
+      "games": 30,
+      "new": false
+     },
+     "term": {
+      "start": 2148,
+      "games": 46,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 2016,
+    "periods": {
+     "week": {
+      "start": 2005,
+      "games": 3,
+      "new": false
+     },
+     "month": {
+      "start": 1923,
+      "games": 43,
+      "new": false
+     },
+     "term": {
+      "start": 1988,
+      "games": 125,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 2004,
+    "periods": {
+     "week": {
+      "start": 1995,
+      "games": 129,
+      "new": false
+     },
+     "month": {
+      "start": 1975,
+      "games": 574,
+      "new": false
+     },
+     "term": {
+      "start": 2039,
+      "games": 770,
+      "new": false
+     }
+    }
+   }
+  },
+  "medievaltwo": {
+   "rapid": {
+    "current": 1431,
+    "periods": {
+     "week": {
+      "start": 1431,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1431,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1431,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1096,
+    "periods": {
+     "week": {
+      "start": 1081,
+      "games": 6,
+      "new": false
+     },
+     "month": {
+      "start": 1160,
+      "games": 109,
+      "new": false
+     },
+     "term": {
+      "start": 1090,
+      "games": 146,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 718,
+    "periods": {
+     "week": {
+      "start": 718,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 786,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "start": 752,
+      "games": 3,
+      "new": false
+     }
+    }
+   }
+  },
+  "michaelon_chess": {
+   "rapid": {
+    "current": 1041,
+    "periods": {
+     "week": {
+      "start": 1041,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "start": 1086,
+      "games": 16,
+      "new": false
+     },
+     "term": {
+      "start": 1057,
+      "games": 20,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1424,
+    "periods": {
+     "week": {
+      "start": 1268,
+      "games": 68,
+      "new": false
+     },
+     "month": {
+      "start": 1409,
+      "games": 320,
+      "new": false
+     },
+     "term": {
+      "start": 1273,
+      "games": 1049,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1520,
+    "periods": {
+     "week": {
+      "start": 1520,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1503,
+      "games": 7,
+      "new": false
+     },
+     "term": {
+      "start": 1374,
+      "games": 40,
+      "new": false
+     }
+    }
+   }
+  },
+  "milena373": {
+   "rapid": {
+    "current": 1842,
+    "periods": {
+     "week": {
+      "start": 1842,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1842,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1842,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1900,
+    "periods": {
+     "week": {
+      "start": 1900,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1900,
+      "games": 21,
+      "new": false
+     },
+     "term": {
+      "start": 1812,
+      "games": 124,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1709,
+    "periods": {
+     "week": {
+      "start": 1709,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1803,
+      "games": 52,
+      "new": false
+     },
+     "term": {
+      "start": 1794,
+      "games": 326,
+      "new": false
+     }
+    }
+   }
+  },
+  "mylesmcmanusrk": {
+   "rapid": {
+    "current": 1677,
+    "periods": {
+     "week": {
+      "start": 1677,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1706,
+      "games": 25,
+      "new": false
+     },
+     "term": {
+      "start": 1650,
+      "games": 46,
+      "new": true
+     }
+    }
+   },
+   "blitz": {
+    "current": 1403,
+    "periods": {
+     "week": {
+      "start": 1403,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1142,
+      "games": 6,
+      "new": false
+     },
+     "term": {
+      "start": 1528,
+      "games": 9,
+      "new": true
+     }
+    }
+   },
+   "bullet": {
+    "current": 1501,
+    "periods": {
+     "week": {
+      "start": 1501,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1514,
+      "games": 9,
+      "new": false
+     },
+     "term": {
+      "start": 1973,
+      "games": 25,
+      "new": true
+     }
+    }
+   }
+  },
+  "niallfitzgerald1": {
+   "rapid": {
+    "current": 1511,
+    "periods": {
+     "week": {
+      "start": 1511,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1511,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1511,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1786,
+    "periods": {
+     "week": {
+      "start": 1786,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1786,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1495,
+      "games": 149,
+      "new": false
+     }
+    }
+   }
+  },
+  "nuqmanzul": {
+   "rapid": {
+    "current": 1976,
+    "periods": {
+     "week": {
+      "start": 1976,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1976,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1976,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1838,
+    "periods": {
+     "week": {
+      "start": 1855,
+      "games": 2,
+      "new": false
+     },
+     "month": {
+      "start": 1855,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "start": 1856,
+      "games": 4,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1571,
+    "periods": {
+     "week": {
+      "start": 1571,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1571,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1571,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  },
+  "quasimodos-self-hate": {
+   "rapid": {
+    "current": 754,
+    "periods": {
+     "week": {
+      "start": 762,
+      "games": 1,
+      "new": false
+     },
+     "month": {
+      "start": 779,
+      "games": 3,
+      "new": false
+     },
+     "term": {
+      "start": 810,
+      "games": 55,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 400,
+    "periods": {
+     "week": {
+      "start": 400,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 400,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 596,
+      "games": 7,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 486,
+    "periods": {
+     "week": {
+      "start": 486,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 486,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 568,
+      "games": 1,
+      "new": false
+     }
+    }
+   }
+  },
+  "rc2903": {
+   "rapid": {
+    "current": 1499,
+    "periods": {
+     "week": {
+      "start": 1499,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1499,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1446,
+      "games": 22,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1007,
+    "periods": {
+     "week": {
+      "start": 1007,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1007,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1106,
+      "games": 9,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1160,
+    "periods": {
+     "week": {
+      "start": 1160,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1160,
+      "games": 2,
+      "new": false
+     },
+     "term": {
+      "start": 1154,
+      "games": 30,
+      "new": false
+     }
+    }
+   }
+  },
+  "shcannyy": {
+   "rapid": {
+    "current": 2081,
+    "periods": {
+     "week": {
+      "start": 2081,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 2081,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1984,
+      "games": 14,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1520,
+    "periods": {
+     "week": {
+      "start": 1520,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1520,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1551,
+      "games": 2,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 1132,
+    "periods": {
+     "week": {
+      "start": 1132,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1143,
+      "games": 1,
+      "new": false
+     },
+     "term": {
+      "start": 1195,
+      "games": 8,
+      "new": false
+     }
+    }
+   }
+  },
+  "shimmy-steel": {
+   "rapid": {
+    "current": 1407,
+    "periods": {
+     "week": {
+      "start": 1407,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1407,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1401,
+      "games": 7,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 1229,
+    "periods": {
+     "week": {
+      "start": 1229,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 1229,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 1229,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 705,
+    "periods": {
+     "week": {
+      "start": 705,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 705,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 705,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  },
+  "therealreggie10": {
+   "rapid": {
+    "current": 120,
+    "periods": {
+     "week": {
+      "start": 120,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 120,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 157,
+      "games": 7,
+      "new": false
+     }
+    }
+   },
+   "blitz": {
+    "current": 100,
+    "periods": {
+     "week": {
+      "start": 100,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 100,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 100,
+      "games": 0,
+      "new": false
+     }
+    }
+   },
+   "bullet": {
+    "current": 100,
+    "periods": {
+     "week": {
+      "start": 100,
+      "games": 0,
+      "new": false
+     },
+     "month": {
+      "start": 100,
+      "games": 0,
+      "new": false
+     },
+     "term": {
+      "start": 100,
+      "games": 0,
+      "new": false
+     }
+    }
+   }
+  }
+ }
+}
